@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BK Ghost</string>
+    <string name="title_activity_main">BK Ghost</string>
+    <string name="package_name">com.bk.ghost</string>
+    <string name="custom_url_scheme">com.bk.ghost</string>
+</resources>
