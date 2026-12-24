@@ -1,0 +1,25 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "bk-s-ghost-game.brajkant02.workers",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "bk-s-ghost-game.brajkant02.workers",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://bk-s-ghost-game.brajkant02.workers.dev/bks-ghost/assets/image.png",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
